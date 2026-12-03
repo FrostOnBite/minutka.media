@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "«Сначала сняли с должности, теперь повезли обратно»: экс-мэра Сосновки Никиту Горелова задержали и отправили в сторону фронта"
-telegram_post: minutka_media/456
+telegram_post: minutka_media/486
 author: kira
 image: /assets/images/2026-12-03-photo-0.jpg
 ---
