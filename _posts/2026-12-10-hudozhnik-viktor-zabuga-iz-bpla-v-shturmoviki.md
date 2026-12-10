@@ -2,7 +2,7 @@
 layout: post
 title: "«Из андеграунда в штурмовики»: как художник Виктор Забуга оказался на передовой после обвинений в сексуализированном насилии"
 telegram_post: minutka_media/
-author: amina
+author: adelina
 image: /assets/images/2026-12-10-photo-0.jpg
 ---
 
